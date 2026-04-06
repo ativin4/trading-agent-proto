@@ -216,9 +216,3 @@ curl -X POST http://127.0.0.1:8080/api/demo/personal-ops \
   -H "Content-Type: application/json" \
   -d '{"request":"Review my calendar, identify the next important meeting, create follow-up tasks, and summarize the plan in notes."}'
 ```
-
-## Submission Narrative
-
-If you need a one-line hackathon pitch:
-
-"An API-based multi-agent orchestration system where a coordinator agent delegates specialist reasoning, uses MCP integrations for live context, stores structured workflow state in Firestore, and completes real multi-step workflows end to end."
